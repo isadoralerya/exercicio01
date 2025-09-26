@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicketsON</title>
+    <style>
+        body {
+            background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+            font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+        header {
+            background: linear-gradient(90deg, #6366f1 60%, #60a5fa 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 110px;
+            padding: 0 20px;
+            border-radius: 0 0 18px 18px;
+            box-shadow: 0 2px 12px #0001;
+        }
+        header img {
+            width: 56px;
+            height: 56px;
+            margin-right: 24px;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: 0 2px 8px #0002;
+        }
+        header h1 {
+            color: #fff;
+            margin: 0;
+            font-weight: bold;
+            letter-spacing: 2px;
+            font-size: 2.2rem;
+            text-shadow: 1px 1px 8px #0002;
+        }
+        nav {
+            background: #e0e7ff;
+            padding: 14px 0;
+            border-radius: 0 0 18px 18px;
+            box-shadow: 0 2px 8px #0001;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 36px;
+            margin: 0;
+            padding: 0;
+            justify-content: center;
+        }
+        nav a {
+            color: #6366f1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 6px 14px;
+            border-radius: 6px;
+            transition: background 0.2s, color 0.2s;
+        }
+        nav a:hover {
+            background: #6366f1;
+            color: #fff;
+        }
+        main {
+            max-width: 980px;
+            margin: 36px auto;
+            display: flex;
+            gap: 36px;
+        }
+        section {
+            flex: 3;
+            background: #fff;
+            border-radius: 16px;
+            padding: 32px 28px;
+            box-shadow: 0 2px 16px #6366f122;
+        }
+        section img {
+            max-width: 100%;
+            border-radius: 12px;
+            margin-bottom: 18px;
+            box-shadow: 0 2px 8px #6366f122;
+        }
+        section h2, section h3, section h4 {
+            color: #6366f1;
+        }
+        section h4 {
+            color: #2563eb;
+        }
+        aside {
+            flex: 1;
+            background: linear-gradient(120deg, #e0e7ff 60%, #f8fafc 100%);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 2px 16px #6366f122;
+            height: fit-content;
+        }
+        aside h3, aside h4, aside h5 {
+            color: #6366f1;
+        }
+        aside ul {
+            padding-left: 18px;
+        }
+        aside li {
+            color: #2563eb;
+            margin-bottom: 8px;
+        }
+        aside a {
+            color: #6366f1;
+            text-decoration: underline;
+            font-weight: 500;
+        }
+        aside a:hover {
+            color: #2563eb;
+        }
+        footer {
+            background: linear-gradient(90deg, #6366f1 60%, #60a5fa 100%);
+            color: #fff;
+            text-align: center;
+            padding: 22px 0;
+            border-radius: 0 0 18px 18px;
+            margin-top: 48px;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            box-shadow: 0 -2px 12px #0001;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid #e0e7ff;
+            margin: 18px 0;
+        }
+        @media (max-width: 900px) {
+            main {
+                flex-direction: column;
+                gap: 0;
+                padding: 0 2vw;
+            }
+            aside {
+                margin-top: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imagens/teste-removebg-preview.png" alt="Logo do site">
+        <h1>TICKETS ON</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Novidades</a></li>
+            <li><a href="#">Seja Membro</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <img src="imagens/Captura de tela 2025-09-05 152040.png" alt="Banner de eventos">
+            <h2>Mais informações:</h2>
+            <p>Busque pelos nossos perfis nas redes sociais para mais informações sobre eventos e atrações!</p>
+            <p>Instagram: <a href="https://instagram.com/tickets_on">@tickets_on</a></p>
+            <p>Facebook: <a href="https://facebook.com/ticketon">ticketon</a></p>
+            <p>X: <a href="#">ONtickets</a></p>
+            <hr>
+            <h2>Para toda a família:</h2>
+            <p>Atrações para todas as idades e para prestigiar com a família.</p>
+            <hr>
+            <h2>Perto de Você</h2>
+            <p>Descubra shows e eventos perto de você!</p>
+            <h4>Clique aqui para adicionar sua localização</h4>
+        </section>
+        <aside>
+            <h3>Para Você:</h3>
+            <ul>
+                <li>Lolapalooza 2026</li>
+                <li>The Weeknd no Brasil 2026</li>
+                <li>Ingressos disponíveis para o The Town</li>
+            </ul>
+            <hr>
+            <h4>Visite também nossa bilheteria física!</h4>
+            <h5>Endereço: Avenida Padre Antônio Brunetti, 1380</h5>
+            <h5>CEP: 46653776-5</h5>
+            <hr>
+            <h4>Horário de funcionamento</h4>
+            <p>Segunda a Sexta: 9h às 18h<br>
+            Sábado: 12h às 16h<br>
+            Domingo: Fechado</p>
+            <hr>
+            <h4>Redes Sociais</h4>
+            <a href="https://www.instagram.com">Instagram</a> | 
+            <a href="https://www.facebook.com">Facebook</a>
+        </aside>
+    </main>
+    <footer>
+        &copy; TicketsON | Compras online e físicas com credibilidade &copy; 2025
+    </footer>
+</body>
+</html>
